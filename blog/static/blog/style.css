@@ -1,0 +1,183 @@
+body {
+    background: #0a2e52; /* Dark blue background color */
+    font-family: 'Quicksand', 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    max-width: 700px;
+    margin: 20px auto;
+    background: #fffafc;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(255, 215, 0, 0.3); /* Gold shadow */
+    padding: 32px 24px;
+    animation: fadeIn 1.2s ease;
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+header h1 {
+    margin: 0;
+    padding: 0;
+}
+
+header h1 a {
+    font-size: 2em;
+    display: inline-block;
+    background: #ffd700; /* Gold background */
+    color: #0a2e52; /* Dark blue text color */
+    padding: 10px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: titleWave 3s infinite alternate;
+    text-decoration: none;
+}
+
+header h1 a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+}
+
+@keyframes titleWave {
+    0% { transform: translateY(0) rotate(-1deg); }
+    100% { transform: translateY(-5px) rotate(2deg); }
+}
+
+h1, h2, h3 {
+    color: #0a2e52; /* Dark blue text color */
+    font-family: 'Pacifico', cursive, sans-serif;
+    margin-bottom: 16px;
+    text-shadow: 0 2px 8px rgba(255, 215, 0, 0.3); /* Gold text shadow */
+}
+
+p {
+    color: #222; /* Darker text for better readability on light backgrounds */
+    font-size: 1.1em;
+    line-height: 1.7;
+}
+
+/* Post list container styling */
+.post-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+.post {
+    background: #e0f7fa; /* Light blue background for posts */
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(255, 215, 0, 0.25); /* Gold shadow */
+    margin-bottom: 24px;
+    padding: 20px 18px;
+    transition: transform 0.3s cubic-bezier(.68,-0.55,.27,1.55), box-shadow 0.3s;
+    animation: postPop 0.8s;
+}
+
+@keyframes postPop {
+    0% { opacity: 0; transform: scale(0.95); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+.post:hover {
+    transform: scale(1.03) rotate(-1deg);
+    box-shadow: 0 8px 32px rgba(255, 215, 0, 0.4); /* Stronger gold shadow on hover */
+}
+
+a, .btn {
+    display: inline-block;
+    color: #fff;
+    background: #0a2e52; /* Dark blue button background */
+    padding: 8px 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(255, 215, 0, 0.3); /* Gold shadow */
+    transition: background 0.3s, box-shadow 0.3s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+
+a:hover, .btn:hover {
+    background: #164a7c; /* Lighter blue on hover */
+    box-shadow: 0 4px 16px rgba(255, 215, 0, 0.5); /* Stronger gold shadow */
+    transform: scale(1.07);
+}
+
+/* Cute icon style for post list */
+.post-list-icon {
+    font-size: 1.5em;
+    color: #ffd700; /* Gold icon color */
+    margin-right: 8px;
+    vertical-align: middle;
+    display: inline-block;
+    animation: heartBeat 1.5s infinite ease-in-out;
+}
+
+@keyframes heartBeat {
+    0% { transform: scale(1); }
+    25% { transform: scale(1.2); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Responsive design */
+@media (max-width: 800px) {
+    .container {
+        max-width: 98vw;
+        padding: 16px 6vw;
+    }
+    h1, h2, h3 {
+        font-size: 1.3em;
+    }
+    .post {
+        padding: 12px 8px;
+    }
+}
+
+/* Post title and content styling */
+.post h2 {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.post h2 a {
+    background: none;
+    color: #0a2e52; /* Dark blue title color */
+    box-shadow: none;
+    padding: 0;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.post h2 a:hover {
+    color: #ffd700; /* Gold color on hover */
+    background: none;
+    transform: translateX(5px);
+    box-shadow: none;
+}
+
+/* Date styling */
+time {
+    display: inline-block;
+    background: #ffd700; /* Gold background for date */
+    color: #0a2e52; /* Dark blue text for date */
+    font-size: 0.8em;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 5px rgba(255, 215, 0, 0.3);
+}
